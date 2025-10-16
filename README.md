@@ -7,7 +7,7 @@ Welcome to my GitHub profile! I am a student at Independent University, Banglade
 ## 📚 Education
 
 **Student at Independent University, Bangladesh (IUB)**  
-_BSc in Computer Science (ongoing)_
+_BSc in Computer Science and Engineering (ongoing)_
 
 ---
 
@@ -43,15 +43,5 @@ Check out my portfolio (coming soon)!
 
 ## 📫 Contact Me
 
-- Email: sabbir.iub@example.com <!-- Replace with your real contact email -->
-- LinkedIn: [linkedin.com/in/sabbir404](#) <!-- Update with your real LinkedIn link -->
-
----
-
-## ⚡ Fun Fact
-
-I love telling stories through both code and photographs—whether it's capturing a moment or solving a problem!
-
----
-
-_Thanks for visiting my profile!_ 🚀
+- Email: sabbirislam7088@gmail.com <!-- Replace with your real contact email -->
+- LinkedIn: [https://www.linkedin.com/in/sabbir-i-997b59288/](#) <!-- Update with your real LinkedIn link -->
