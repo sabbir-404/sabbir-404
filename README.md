@@ -29,7 +29,7 @@ _BSc in Computer Science and Engineering (ongoing)_
 ## 📸 Photography
 
 Outside of programming, I am passionate about photography. As a part-time photographer at IUB, I capture campus events, student life, and special moments.  
-Check out my portfolio [https://sabbir-404.github.io/shutterstory/](#)
+Check out my portfolio [https://sabbir-404.github.io/shutterstory/](blank)
 
 ---
 
