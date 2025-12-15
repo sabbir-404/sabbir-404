@@ -29,7 +29,7 @@ _BSc in Computer Science and Engineering (ongoing)_
 ## 📸 Photography
 
 Outside of programming, I am passionate about photography. As a part-time photographer at IUB, I capture campus events, student life, and special moments.  
-Check out my portfolio (coming soon)!
+Check out my portfolio [https://sabbir-404.github.io/shutterstory/](url)
 
 ---
 
@@ -43,5 +43,5 @@ Check out my portfolio (coming soon)!
 
 ## 📫 Contact Me
 
-- Email: sabbirislam7088@gmail.com <!-- Replace with your real contact email -->
-- LinkedIn: [https://www.linkedin.com/in/sabbir-i-997b59288/](#) <!-- Update with your real LinkedIn link -->
+- Email: sabbirislam7088@gmail.com
+- LinkedIn: [https://www.linkedin.com/in/sabbir-i-997b59288/](#)
